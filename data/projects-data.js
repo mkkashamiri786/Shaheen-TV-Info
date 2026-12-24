@@ -10,5 +10,5 @@ window.PROJECTS = [
   { name:"Shaheen Sports TV", icon:"fas fa-futbol", color:"#22c55e", tag:"Media • Sports", detail:"A dedicated platform for sports updates and entertainment.", image:"images/projects/shaheen-sports-tv.svg", link:"https://shaheensportstv.blogspot.com/", badge:"" },
   { name:"Portfolio Profile Website", icon:"fas fa-user-astronaut", color:"#22d3ee", tag:"Web • UI Design", detail:"Animated professional portfolio — the one you are viewing right now.", image:"images/projects/portfolio.svg", link:"", badge:"Live Now" },
   { name:"SHAHEEN-MD WhatsApp Bot", icon:"fab fa-whatsapp", color:"#25d366", tag:"Automation • Bot", detail:"Telegram-controlled WhatsApp bot — pairing and admin panel on Telegram.", image:"images/projects/shaheen-md-bot.svg", link:"", badge:"Private Project" },
-  { name:"My Projects Website", icon:"fas fa-share-nodes", color:"#ec4899", tag:"Media • Social", detail:"A growing audience of 15.6K+ followers across every platform.", image:"images/projects/social-network.svg", link:"https://shaheentv.xo.je/l", badge:"" }
+  { name:"My Projects Website", icon:"fas fa-share-nodes", color:"#ec4899", tag:"Media • Social", detail:"A growing audience of 15.6K+ followers across every platform.", image:"images/projects/social-network.svg", link:"https://shaheentv.xo.je/", badge:"" }
 ];
